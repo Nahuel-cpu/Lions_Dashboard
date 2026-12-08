@@ -35,7 +35,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build y push imagen app (php-fpm)
-        uses: docker/build-push-action@562e51947939164e4fe808a6eab5101977e509e0 # v7.4.0
+        uses: docker/build-push-action@701ce7f32c417b7cd6138a18eb2da89f834fa296 # v7.4.0
         with:
           context: .
           target: app
@@ -48,7 +48,7 @@ jobs:
           cache-to: type=gha,mode=max
 
       - name: Build y push imagen web (nginx + assets)
-        uses: docker/build-push-action@562e51947939164e4fe808a6eab5101977e509e0 # v7.4.0
+        uses: docker/build-push-action@701ce7f32c417b7cd6138a18eb2da89f834fa296 # v7.4.0
         with:
           context: .
           target: web
